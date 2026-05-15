@@ -17,18 +17,16 @@ Passionate about clean architecture, scalable distributed systems, and leveragin
 
 ---
 
-### 👀 I’m Interested In
-- Mobile development (Flutter, React Native)
+### 👀 I'm Interested In
 - Scalable cloud-native architecture
+- AI & LLM integration (MCP, OpenAI API, LangChain)
 - Open source collaboration
 
 ---
 
-### 🌱 I’m Currently Learning
-- Mobile development with Flutter/React Native
-- Backend Development (Java and Go lang )
-- Serverless applications on AWS and GCP
-
+### 🌱 I'm Currently Learning
+- Backend Development (Go lang)
+- AI & LLM integration (MCP, OpenAI API, LangChain)
 ---
 
 
@@ -39,10 +37,6 @@ Passionate about clean architecture, scalable distributed systems, and leveragin
 
 ---
 
-### ⚡ Fun Fact
-I once deployed a scalable app across **three cloud providers (GCP, AWS, Alibaba Cloud)** for fun – just to compare performance and costs.
-
----
 
 ### 🧰 Tech Stack
 
