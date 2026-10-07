@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Glenn, 
 
-Software Engineer | 6+ Years Experience
+Software Engineer | 7+ Years Experience
 
 Software engineer with 6+ years of experience building scalable, high-performance web and mobile applications using JavaScript, TypeScript, React.js, Vue.js, Next.js, React Native, Node.js, and Python.
 
