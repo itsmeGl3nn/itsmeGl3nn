@@ -33,7 +33,7 @@ Passionate about clean architecture, scalable distributed systems, and leveragin
 ### 📫 How to Reach Me
 - 📧 Email: tolentinog945@gmail.com
 - 🌐 LinkedIn: [linkedin.com/in/glenn-tolentino](https://www.linkedin.com/in/glenn-tolentino/)
-- 💼 Portfolio/Website: [*(glenn-dev-vercell.app)*](https://glenn-dev.vercel.app/)
+- 💼 Portfolio/Website: [*(glenn-tolentino.com)*](https://glenn-tolentino.com/)
 
 ---
 
