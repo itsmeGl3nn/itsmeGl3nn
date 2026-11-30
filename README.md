@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Glenn, 
 
-Software Engineer | 7+ Years Experience
+Software Engineer | Full-Stack Developer
 
-Software engineer with 6+ years of experience building scalable, high-performance web and mobile applications using JavaScript, TypeScript, React.js, Vue.js, Next.js, React Native, Node.js, and Python.
+Software engineer with 7+ years of experience building scalable, high-performance web and mobile applications using JavaScript, TypeScript, React.js, Vue.js, Next.js, React Native, Node.js, and Python.
 
 Experienced in designing and developing RESTful APIs, microservices, and cloud-native applications with a strong focus on AWS serverless architecture and cloud services. Hands-on experience with AWS Lambda for event-driven systems, along with AWS services such as EC2, S3, API Gateway, and IAM. Skilled in deploying and managing production applications using NGINX and Apache server configurations.
 
