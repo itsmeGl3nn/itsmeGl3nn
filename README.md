@@ -217,20 +217,6 @@ Security Automation, and Compliance.
 
 ---
 
-## 🌱 I'm Currently Learning
-
-- Go (Golang)
-- Advanced Python
-- Machine Learning Fundamentals
-- LLM Application Development
-- Advanced RAG Architectures
-- Agentic AI Engineering
-- LLMOps & MLOps
-- AI Evaluation & Observability
-- Advanced System Design
-
----
-
 ## 🎓 Certifications
 
 - Couchbase Certified Associate — Node.js Development and Architecture
