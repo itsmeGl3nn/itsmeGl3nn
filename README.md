@@ -1,242 +1,59 @@
-# 👋 Hi, I'm Glenn Tolentino
-
-### Software Engineer | Full-Stack Developer | AI-Assisted & Agentic Development
-
-![Profile Views](https://komarev.com/ghpvc/?username=itsmeGl3nn&color=blue)
-
-## 👨‍💻 About Me
-
-I'm a Software Engineer with 7+ years of experience building scalable,
-secure, and high-performance web applications, enterprise systems,
-CRM, CMS, and e-commerce platforms.
-
-My core expertise includes JavaScript, TypeScript, React.js, Vue.js,
-Next.js, Node.js, PHP, and Python, with a strong background in
-RESTful APIs, microservices, cloud-native applications, and
-serverless architecture.
-
-I leverage AI-assisted and agentic development tools such as
-Claude Code, OpenAI Codex, OpenCode, Cursor, and ChatGPT throughout
-the software development lifecycle.
-
-My engineering approach emphasizes specification-driven development,
-multi-agent workflows, MCP integration, automated testing,
-security validation, and human-in-the-loop approvals.
-
-I'm currently expanding my expertise in AI Engineering,
-LLM applications, agentic systems, RAG, and AI governance.
-
+# Glenn Tolentino
+ 
+**Software Engineer · Full-Stack · AI-Assisted & Agentic Development**
+ 
+[Portfolio](https://glenn-tolentino.com/) · [LinkedIn](https://www.linkedin.com/in/glenn-tolentino/) · [Email](mailto:tolentinog945@gmail.com)
+ 
 ---
-
-## 🚀 Core Expertise
-
-- Full-Stack Software Engineering
-- Backend Engineering & API Development
-- System Design & Software Architecture
-- Cloud-Native & Serverless Architecture
-- AI-Assisted & Agentic Development
-- Specification-Driven Development
-- DevOps & CI/CD Automation
-- Automated Testing & Code Quality
-- Application Security & Performance Optimization
-
+ 
+### About
+ 
+Software Engineer with 7+ years of experience building scalable, secure web applications, enterprise systems, CRM, CMS, and e-commerce platforms. I work spec-first with AI agents, automated testing, and human-in-the-loop review, and I'm currently deepening my skills in AI Engineering, RAG, agentic systems, and AI governance.
+ 
 ---
-
-## 🤖 AI-Assisted & Agentic Development
-
-### AI Coding Tools
-
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge)
-![Codex](https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white)
-![OpenCode](https://img.shields.io/badge/OpenCode-18181B?style=for-the-badge)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=for-the-badge)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### AI & LLM Technologies
-
-- OpenAI API
-- Model Context Protocol (MCP)
-- LangChain & LangGraph
-- Ollama
-- Retrieval-Augmented Generation (RAG)
-- Embeddings & Vector Search
-- Qdrant
-- FastAPI
-
-### AI Engineering Practices
-
-- Prompt & Context Engineering
-- Specification-Driven Development
-- Multi-Agent Workflows
-- Agent Orchestration
-- Task Decomposition
-- Human-in-the-Loop Approvals
-- AI-Generated Code Validation
-- AI Governance & Guardrails
-
+ 
+### Tech Stack
+ 
+**Languages:** JavaScript, TypeScript, Python, PHP<br>
+**Frontend:** React, Next.js, Vue, React Native, Tailwind CSS, Material UI<br>
+**State:** Redux, Zustand, Pinia<br>
+**Backend:** Node.js, Express, FastAPI, Flask, Laravel<br>
+**Data:** PostgreSQL, MySQL, DynamoDB, Couchbase, Qdrant<br>
+**AWS:** Lambda, API Gateway, DynamoDB, S3, EC2, Cognito, CloudWatch, IAM, SAM, LocalStack<br>
+**GCP:** Cloud Run, App Engine, Compute Engine, Cloud Storage, Firestore, IAM<br>
+**DevOps:** Docker, Docker Compose, CI/CD, Linux, NGINX, Apache, Git<br>
+**Hosting:** Hostinger VPS, Alibaba Cloud ECS<br>
+**Testing:** Vitest, unit, integration, regression, code review, security validation
+ 
 ---
-
-## 🧰 Tech Stack
-
-### Programming Languages
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-
-### Frontend Development
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-
-### Backend Development
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### Databases & Vector Search
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge)
-
-### State Management
-
-- Redux
-- Zustand
-- Pinia
-
-### Testing & Quality Assurance
-
-![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
-
-- Unit Testing
-- Integration Testing
-- Regression Testing
-- Code Reviews
-- Security Validation
-
-### DevOps & Developer Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
-- Docker Compose
-- CI/CD Pipelines
-- Linux Server Administration
-- Git Workflows
-- Agile/Scrum
-- JIRA
-
+ 
+### AI Engineering
+ 
+**Tools:** Claude Code, Codex, OpenCode, Cursor, ChatGPT<br>
+**Stack:** OpenAI API, MCP, LangChain, LangGraph, Ollama, RAG, embeddings, vector search<br>
+**Practices:** Context engineering, spec-driven development, multi-agent orchestration, guardrails, AI governance
+ 
 ---
-
-## ☁️ Cloud & Deployment
-
-![AWS](https://img.shields.io/badge/Amazon_Web_Services-232F3E?style=for-the-badge)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-
-### Amazon Web Services (AWS)
-
-- AWS Lambda
-- Amazon API Gateway
-- Amazon EC2
-- Amazon S3
-- Amazon DynamoDB
-- Amazon Cognito
-- Amazon CloudWatch
-- AWS IAM
-- AWS SAM
-- LocalStack
-
-### Google Cloud Platform (GCP)
-
-- Cloud Run
-- App Engine
-- Compute Engine
-- Cloud Storage
-- Cloud IAM
-- Firestore
-
-### Other Hosting Platforms
-
-- Hostinger VPS
-- Alibaba Cloud ECS
-- Dockerized Application Deployments
-- NGINX & Apache Configuration
-- SSL/TLS & SSH Server Management
-
+ 
+### Featured Projects
+ 
+**NexusDesk** — AI-powered, multi-tenant contact center with ticketing, role-based access, call logging, and audit trails.<br>
+`React` `TypeScript` `Node.js` `Lambda` `API Gateway` `DynamoDB` `Cognito` `Docker`
+ 
+**ComplyAIgent** — Agentic DevSecOps compliance platform with policy analysis, security guardrails, and human approvals.<br>
+`LangGraph` `DevSecOps` `AI Governance` `Security Automation`
+ 
 ---
-
-## 🏗️ Featured Projects
-
-### 🎧 NexusDesk — AI-Powered Contact Center
-
-A multi-tenant contact center platform designed to support intelligent
-ticket management, customer service automation, role-based access
-control, call logging, and audit logging.
-
-**Tech Stack:** React, TypeScript, Node.js, AWS Lambda,
-API Gateway, DynamoDB, Cognito, Docker, LocalStack.
-
-### 🛡️ ComplyAIgent — Agentic DevSecOps Platform
-
-An agentic compliance platform designed to integrate AI-powered
-policy analysis, security guardrails, compliance validation,
-and human-in-the-loop approvals into software development workflows.
-
-**Focus:** Agentic AI, LangGraph, DevSecOps, AI Governance,
-Security Automation, and Compliance.
-
+ 
+### Certifications
+ 
+- [AWS Certified AI Practitioner](https://www.credly.com/badges/48bd61f6-625c-41fc-8138-1ce7734e2787/linked_in_profile) · AWS · 2026
+- [Python Developer Associate](https://www.datacamp.com/certificate/PDEVA0012254501016) · DataCamp · 2026
+- [Couchbase Certified Associate Architect with Capella](https://www.credly.com/badges/b4985b27-9332-4826-9cc5-ef3403c5cca6/linked_in_profile) · Couchbase · 2025
+- [Couchbase Certified Associate Node.js Developer with Capella](https://www.credly.com/badges/9cde0a4a-75dd-4d01-974d-1c822cba8497/linked_in_profile) · Couchbase · 2025
+- AWS Partner: Accreditation (Technical) · AWS · 2022
+ 
 ---
-
-## 👀 I'm Interested In
-
-- AI Engineering & Applied AI
-- Forward Deployed Engineering (FDE)
-- Agentic AI & Multi-Agent Systems
-- Distributed Systems
-- Cloud-Native Architecture
-- AI Governance & Responsible AI
-- Intelligent Workflow Automation
-- Open Source Collaboration
-
----
-
-## 🎓 Certifications
-
-- Couchbase Certified Associate — Node.js Development and Architecture
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/glenn-tolentino/)
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://glenn-tolentino.com/)
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tolentinog945@gmail.com)
-
----
-
-## 💬 Engineering Philosophy
-
-> AI accelerates development, but engineering judgment ensures
-> quality, security, reliability, and accountability.
-
-**Building scalable software. Exploring intelligent systems.
-Engineering reliable AI-powered solutions.**
+ 
+*AI accelerates development. Engineering judgment ensures quality, security, and accountability.*
+ 
